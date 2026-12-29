@@ -40,7 +40,9 @@
 
 | Компонент | Версия | Лицензия | Текст лицензии | Источник |
 |---|---|---|---|---|
-| Silero TTS, русская модель (озвучка), © Silero Team | v5_6_ru | **CC BY-NC-SA 4.0: только некоммерческое использование** | https://creativecommons.org/licenses/by-nc-sa/4.0/ | https://github.com/snakers4/silero-models |
+| Pokka (озвучка): пакет pokka-tts и веса | 1.2.0, веса v1.1 | Apache-2.0 | `<Voice>\pokka\model\LICENSE` | https://github.com/bgub/pokka |
+| Русские голоса Pokka из записей FLEURS-R, © Google | ru, ru-f | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ | https://huggingface.co/datasets/google/fleurs-r |
+| Kyutai Mimi (в составе Pokka), © Kyutai | — | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ | https://huggingface.co/kyutai/mimi |
 | Silero VAD | — | MIT | https://github.com/snakers4/silero-vad/blob/master/LICENSE | https://github.com/snakers4/silero-vad |
 | GigaAM v4 (распознавание речи), © Сбер; сборка ONNX istupakov | v4 | MIT | https://huggingface.co/istupakov/gigaam-v4-onnx/blob/main/LICENSE.txt | https://github.com/salute-developers/GigaAM |
 | ONNX Runtime | 1.32.0 | MIT | `<Voice>\lib\onnxruntime-*.dist-info` | https://github.com/microsoft/onnxruntime |
@@ -49,7 +51,7 @@
 | silero-stress | 1.5 | MIT | `<Voice>\lib\silero_stress-*.dist-info` | https://github.com/snakers4/silero-stress |
 | flatbuffers, protobuf, docopt | — | Apache-2.0, BSD-3-Clause, MIT | `<Voice>\lib\*.dist-info` | страницы пакетов на https://pypi.org |
 
-Модель озвучки Silero распространяется без изменений. Пока она в составе, озвучкой Лили нельзя пользоваться в коммерческих целях.
+Голоса и веса Pokka распространяются без изменений.
 
 ## Прочее
 

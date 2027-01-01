@@ -123,19 +123,19 @@ Windows 10/11 · модели на вашем компьютере или в о�
 
 ### Без загрузчика (например, для установки с флешки)
 
-Скачайте из раздела [Releases](../../releases/latest) **все четыре файла** в одну папку и запустите `Lily-Setup-1.0.14.exe`. Имена файлов не меняйте.
+Скачайте из раздела [Releases](../../releases/latest) **все четыре файла** в одну папку и запустите `Lily-Setup-1.0.15.exe`. Имена файлов не меняйте.
 
-- `Lily-Setup-1.0.14.exe` (8 МБ)
-- `Lily-Setup-1.0.14-1.bin` (1,9 ГБ)
-- `Lily-Setup-1.0.14-2.bin` (1,9 ГБ)
-- `Lily-Setup-1.0.14-3.bin` (1,3 ГБ)
+- `Lily-Setup-1.0.15.exe` (8 МБ)
+- `Lily-Setup-1.0.15-1.bin` (1,9 ГБ)
+- `Lily-Setup-1.0.15-2.bin` (1,9 ГБ)
+- `Lily-Setup-1.0.15-3.bin` (1,3 ГБ)
 
 ## Проверка файлов
 
 Загрузчик проверяет файлы сам. Если скачивали вручную, откройте PowerShell в папке с файлами и выполните:
 
 ```powershell
-Get-FileHash Lily-Setup-1.0.14*
+Get-FileHash Lily-Setup-1.0.15*
 ```
 
 <details>
@@ -144,10 +144,10 @@ Get-FileHash Lily-Setup-1.0.14*
 Суммы должны совпасть (регистр букв не важен):
 
 ```
-9b22d37d81b42a9539e6a6892a9d6d4e82580e36481af9472fb17805642f2eda  Lily-Setup-1.0.14.exe
-f648c6b03fbe5a84e0b986a4daae6809d67e7f8e897ad6eb2bbaec74ca42d4df  Lily-Setup-1.0.14-1.bin
-f74790978804c76c33da14c470b24a341e8a2d71901aa15eea0e1b48ec61b053  Lily-Setup-1.0.14-2.bin
-d9f3f400a1f24e49014bc8ba17b5424cd3c0cacb9f49511724072d5f11ab2f82  Lily-Setup-1.0.14-3.bin
+1229b36d1040fe98e876b9a6f66b039d79e1bd526ee43846ff67cf79d23154dc  Lily-Setup-1.0.15.exe
+b59925512a39b51d2ef63b56bd02d8638b879cfc9085a009cd0344af6d30a4ea  Lily-Setup-1.0.15-1.bin
+f26450c66d1735c3d206c643d2a5cd794b77579a09f4d44638b1507abe97be32  Lily-Setup-1.0.15-2.bin
+74dba2771a73dd70e6a47fc8545803bee32e1cfd910923bc35023bee8cf3974a  Lily-Setup-1.0.15-3.bin
 ```
 
 </details>

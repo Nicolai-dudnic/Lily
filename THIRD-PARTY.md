@@ -10,8 +10,9 @@
 |---|---|---|---|---|
 | Electron (вместе с Chromium и FFmpeg) | 43.4.1 | MIT; части Chromium и FFmpeg — свои, в том числе LGPL | `LICENSE`, `LICENSES.chromium.html` | https://github.com/electron/electron |
 | Node.js | 24.16.0 | MIT и лицензии встроенных библиотек | `resources\app\runtime\node\LICENSE` | https://github.com/nodejs/node/tree/v24.16.0 |
-| OpenCode | 2.6.7 | MIT | `resources\app\runtime\opencode\node_modules\opencode-ai\LICENSE` | https://github.com/sst/opencode |
-| Ollama | 0.40.25 | MIT; библиотеки видеокарт — свои | внутри `resources\app\runtime\ollama` | https://github.com/ollama/ollama |
+| OpenCode | 2.7.0 | MIT | `resources\app\runtime\opencode\node_modules\opencode-ai\LICENSE` | https://github.com/sst/opencode |
+| Lobe Icons (логотипы ИИ-сервисов; сами знаки принадлежат их владельцам) | 2.13.0 | MIT | `resources\app\assets\logos\LICENSE.txt` | https://github.com/lobehub/lobe-icons |
+| Ollama | 0.40.26 | MIT; библиотеки видеокарт — свои | внутри `resources\app\runtime\ollama` | https://github.com/ollama/ollama |
 | Git for Windows | 2.55.0.windows.5 | GPL-2.0; входящие в него программы — свои | `resources\app\runtime\git\LICENSE.txt` | https://github.com/git-for-windows/git/releases/tag/v2.55.0.windows.5 |
 | Eclipse Temurin (OpenJDK) | 21.0.13 | GPL-2.0 с Classpath Exception | `resources\app\runtime\android-tools\java\NOTICE` и `java\legal` | https://github.com/adoptium/temurin-build и https://github.com/openjdk/jdk21u |
 | jadx | 1.5.7 | Apache-2.0 | `resources\app\runtime\android-tools\jadx\LICENSE`, `NOTICE` | https://github.com/skylot/jadx |
@@ -46,7 +47,7 @@
 | Silero VAD | — | MIT | https://github.com/snakers4/silero-vad/blob/master/LICENSE | https://github.com/snakers4/silero-vad |
 | GigaAM v4 (распознавание речи), © Сбер; сборка ONNX istupakov | v4 | MIT | https://huggingface.co/istupakov/gigaam-v4-onnx/blob/main/LICENSE.txt | https://github.com/salute-developers/GigaAM |
 | ONNX Runtime | 1.32.0 | MIT | `<Voice>\lib\onnxruntime-*.dist-info` | https://github.com/microsoft/onnxruntime |
-| onnx-asr | 0.13.0 | MIT | `<Voice>\lib\onnx_asr-*.dist-info` | https://github.com/istupakov/onnx-asr |
+| onnx-asr | 0.14.0 | MIT | `<Voice>\lib\onnx_asr-*.dist-info` | https://github.com/istupakov/onnx-asr |
 | num2words | 0.5.14 | LGPL | `<Voice>\lib\num2words-*.dist-info` | https://github.com/savoirfairelinux/num2words |
 | silero-stress | 1.5 | MIT | `<Voice>\lib\silero_stress-*.dist-info` | https://github.com/snakers4/silero-stress |
 | flatbuffers, protobuf, docopt | — | Apache-2.0, BSD-3-Clause, MIT | `<Voice>\lib\*.dist-info` | страницы пакетов на https://pypi.org |
